@@ -1,0 +1,34 @@
+# Build
+build/
+.vs/
+CMakeUserPresets.json
+
+# Runtime / logs
+Log/
+logs/
+*.log
+offline_out.png
+
+# Deploy pack binaries (rebuild + sync locally)
+deploy/BoneStructure2/*.exe
+deploy/BoneStructure2/*.dll
+deploy/BoneStructure2/OpenNI2/
+deploy/BoneStructure2/OpenNI.ini
+deploy/BoneStructure2/extensions/
+deploy/BoneStructure2/drivers/
+deploy/BoneStructure2/Log/
+deploy/BoneStructure2/logs/
+
+# Unpacked SDK / unused model dumps
+models/_rtmpose_cpu_sdk/
+models/_tmp/
+models/*.pt
+yolov8*.pt
+yolov8*.onnx
+OrbbecSDKConfig.xml
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.user

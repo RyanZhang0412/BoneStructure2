@@ -1,0 +1,14 @@
+[
+  { "name": "upper_arm_L",      "a": 5,  "b": 7  },
+  { "name": "upper_arm_R",      "a": 6,  "b": 8  },
+  { "name": "forearm_L",        "a": 7,  "b": 9  },
+  { "name": "forearm_R",        "a": 8,  "b": 10 },
+  { "name": "thigh_L",          "a": 11, "b": 13 },
+  { "name": "thigh_R",          "a": 12, "b": 14 },
+  { "name": "shin_L",           "a": 13, "b": 15 },
+  { "name": "shin_R",           "a": 14, "b": 16 },
+  { "name": "shoulder_width",   "a": 5,  "b": 6  },
+  { "name": "hip_width",        "a": 11, "b": 12 },
+  { "name": "torso_height",     "a": 5,  "b": 11 },
+  { "name": "spine_length",     "a": 11, "b": 0  }
+]
